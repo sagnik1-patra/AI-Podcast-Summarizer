@@ -213,7 +213,7 @@ Reduce MAX_EPISODES (in the build cell), increase MIN_DF, or decrease N_TOPICS.
 
 Weird chapters
 Adjust CHUNK_WORDS (e.g., 200–400) or reduce N_TOPICS (8–10).
-
+![Confusion Matrix Heatmap](Heatmap.png)
 🚀 Roadmap
 
 Whisper transcription for audio upload.
