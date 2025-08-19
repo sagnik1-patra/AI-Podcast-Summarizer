@@ -1,0 +1,18 @@
+project: AI Podcast Summarizer & Topic Mapper (Robust)
+data:
+  train_json: C:\Users\sagni\Downloads\AI Podcast Summarizer\archive\train-transcripts-aligned.json
+  valid_json: C:\Users\sagni\Downloads\AI Podcast Summarizer\archive\valid-transcripts-aligned.json
+  test_json: C:\Users\sagni\Downloads\AI Podcast Summarizer\archive\test-transcripts-aligned.json
+  episodes_loaded: 663
+modeling:
+  n_topics: 12
+  min_df: 5
+  max_df: 0.4
+  random_seed: 42
+  chunk_words: 300
+  highlights_per_episode: 4
+artifacts:
+  pkl: C:\Users\sagni\Downloads\AI Podcast Summarizer\podcast_topic_model.pkl
+  h5: C:\Users\sagni\Downloads\AI Podcast Summarizer\podcast_topics.h5
+  json: C:\Users\sagni\Downloads\AI Podcast Summarizer\podcast_summaries.json
+  yaml: C:\Users\sagni\Downloads\AI Podcast Summarizer\podcast_config.yaml
